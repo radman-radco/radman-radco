@@ -20,7 +20,7 @@ I use AI as a tool, not a crutch. I always review generated code myself before i
 
 | Project | Description |
 |---|---|
-| **Seamus Garvey — Nottingham Trent University** | Built and maintained a website for Seamus Garvey, professor at NTU, alongside the MDES Alliance site [mdesalliance.com](https://mdesalliance.com) |
+| **Seamus Garvey — The University of Nottingham** | Built and maintained a website for Seamus Garvey, professor at NTU, alongside the MDES Alliance site [mdesalliance.com](https://mdesalliance.com) |
 | **Bruce Firmware Modules** | Evil Portal, deauther, and KARMA attack modules for LilyGO T-Embed CC1101 |
 | **Arduino Door Light Controller** | NeoPixel strip + IR remote, custom latching logic |
 | **3D-Printed Smart Switch** | Designed and printed housing, wired custom logic |
@@ -30,11 +30,11 @@ I use AI as a tool, not a crutch. I always review generated code myself before i
 
 ## Skills
 
-**Languages:** JavaScript (Node.js) · Python · PHP · C++ · C# · HTML · SQL · Bash
+**Languages:** JavaScript (Node.js) · Python · PHP · C++ · C# · GO · SQL · Bash
 
-**Backend:** PostgreSQL · Redis · Cassandra · Docker · nginx · PM2
+**Backend:** PostgreSQL · Redis · Cassandra · Docker · nginx · PM2 . CF Workers 
 
-**Networking:** Reverse proxying · Load balancing · VPNs · Cloudflare · VPS management
+**Networking:** Reverse proxying · Load balancing · VPNs · Cloudflare · VPS management · Diffie Helmen Key exchange · Device fingerprinting
 
 **Frontend:** Vanilla JS · Streaming UI · SSE
 
