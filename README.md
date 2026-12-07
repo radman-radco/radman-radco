@@ -62,3 +62,5 @@ I run my own home lab on a self-hosted server. This is where I learned Linux adm
 
 - [radyai.com](https://radyai.com)
 - [code.radman@gmail.com](mailto:code.radman@gmail.com)
+
+Eat - Code - Sleep - Repeat 
