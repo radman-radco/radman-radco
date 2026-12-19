@@ -4,7 +4,7 @@
 
 Self-taught developer, 16, based in Nottingham, UK. I started building things at age 9 and have been going ever since — mostly solo, mostly from scratch.
 
-Currently completing my GCSEs (Year 11), with A-Levels planned in Maths, Further Maths, and Computer Science. Looking at Cambridge CS and degree apprenticeships long-term.
+Currently completing my GCSEs (Year 11), with A-Levels planned in Maths, Further Maths, and Computer Science. Looking at Cambridge CS and degree apprenticeships long-term. 
 
 I use AI as a tool, not a crutch. I always review generated code myself before it goes anywhere near production.
 
