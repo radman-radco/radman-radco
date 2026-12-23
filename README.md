@@ -64,5 +64,5 @@ I run my own home lab on a self-hosted server. This is where I learned Linux adm
 - [code.radman@gmail.com](mailto:code.radman@gmail.com)
 
 
-Eat - Code - Sleep - Repeat 
+Eat - Code - Sleep - Repeat <br>
 It works on my machine!
